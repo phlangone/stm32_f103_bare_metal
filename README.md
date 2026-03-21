@@ -87,3 +87,8 @@ This repository demonstrates practical use of:
 
 Paulo Henrique Langone  
 Embedded Systems / Industrial Electronics
+
+---
+
+# Credits
+Based on STM32 Bare Metal Course from WRkits and Daniel Quispe.
